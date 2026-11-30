@@ -1,0 +1,23 @@
+# Local environment and Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Source dataset and local data files (download separately from Kaggle)
+data/raw/
+the-berka-dataset.zip
+*.csv
+
+# Local secrets and database exports
+.env
+.env.*
+!.env.example
+*.sql.gz
+*.dump
+*.bak
+
+# PDF assembly intermediates
+dashboard/project_report_narrative.pdf
+dashboard/powerbi_report_pages.pdf
+docs/hr_project_report.html
