@@ -29,7 +29,8 @@ I loaded the Berka CSV files with a Python script, used MySQL to profile and cle
 
 ## Data quality summary
 
-I processed 1,079,680 rows across 8 source tables. I kept raw and cleaned tables separate; see [`docs/`](docs/) for checks and transformation details.
+I processed 1,079,680 rows across 8 source tables.  
+I kept raw and cleaned tables separate; see [`docs/`](docs/) for checks and transformation details.
 
 ## Run it yourself
 
